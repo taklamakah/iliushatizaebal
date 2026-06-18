@@ -1,0 +1,3 @@
+setting_a = default
+setting_b = default
+setting_c = default
