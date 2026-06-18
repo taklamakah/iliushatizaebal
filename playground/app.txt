@@ -4,3 +4,4 @@ line 2
 line 3
 rebase c1
 rebase c2
+rebase c3
