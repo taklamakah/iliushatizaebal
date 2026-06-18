@@ -2,3 +2,4 @@ App playground file. Меняй меня в упражнениях.
 line 1
 line 2
 line 3
+rebase c1
